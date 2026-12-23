@@ -29,9 +29,10 @@
 ## Certifications and training
 - Claude Certified Architect (Anthropic)
 - Claude Certified Developer Foundations (Anthropic)
-- The Complete Agentic AI Engineering Course (Udemy / TCS)
-- Generative and Agentic AI in Production (TCS)
-- Production AI Agents (Udemy / TCS)
+- Agentic AI Business Solutions Architect, AB-100 (Microsoft)
+- Developing AI Apps and Agents on Azure, AI-103 (Microsoft)
+- GitHub Copilot, GH-300 (GitHub)
+- Exam passed: Designing Microsoft Azure Infrastructure Solutions, AZ-305 (Microsoft)
 
 ## Publication
 - "Automated Network Vulnerability Assessment with Nmap: A Comprehensive Approach", peer-reviewed IEEE conference paper, ICACCTech 2024 (first author). https://ieeexplore.ieee.org/document/10918528
